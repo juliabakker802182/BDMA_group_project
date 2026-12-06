@@ -1,0 +1,23 @@
+variable,type,description
+activity_year,integer,"Year the application was decided (2022 training, 2023 validation, 2024 test)"
+rejected,factor,"Target: Rejected if the application was denied, Approved if originated or approved but not accepted"
+income,numeric,"Gross annual income relied on in the decision, USD thousands"
+loan_amount,numeric,"Requested loan amount, USD (midpoint of a 10,000 band)"
+property_value,numeric,"Value of the property, USD (midpoint of a 10,000 band)"
+loan_to_value_ratio,numeric,Loan amount as a percentage of property value (calculated from loan amount and property value when not reported)
+loan_to_income_ratio,numeric,Loan amount divided by annual income (derived)
+debt_to_income_band,factor,"Monthly debt payments relative to income, in bands"
+loan_type,factor,"Conventional, FHA, VA or USDA loan"
+loan_term_group,factor,"Loan term: 30 years, shorter or longer"
+conforming_loan_limit,factor,Whether the loan is within the conforming loan limit
+submitted_directly,factor,Whether the application was submitted directly to the lender
+has_co_applicant,factor,Whether there is a co-applicant
+credit_score_model,factor,Type of credit score used (not the score itself)
+underwriting_system,factor,First automated underwriting system used
+lender_rejection_rate,numeric,"Lender's 2022 rejection rate, smoothed (out of fold for 2022 rows)"
+lender_log_applications,numeric,Log of 1 + the lender's number of 2022 applications
+county,factor,Maryland county FIPS code
+tract_to_msa_income_percentage,numeric,Census tract median family income as a percentage of the area median
+*_missing,0/1,1 if the value was missing or invalid and filled with the 2022 median
+(capping),note,"income, loan_amount, property_value and loan_to_income_ratio are capped at the 2022 1st and 99th percentiles"
+audit_*,text/numeric,"Race, ethnicity, sex, age and tract minority share (fairness check) and first denial reason (error analysis); never used as predictors"
