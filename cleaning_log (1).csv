@@ -1,6 +1,0 @@
-step,applications,rejected,rejection_rate_percent
-Study population (after Step 1),207710,18559,8.94
-Exact duplicate rows removed,207703,18554,8.93
-Partially exempt reports removed,205733,18308,8.9
-Non-standard loan products removed,204736,17861,8.72
-Final modelling dataset,204736,17861,8.72
