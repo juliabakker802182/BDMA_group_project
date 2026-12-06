@@ -18,9 +18,9 @@ HMDA data can be revised after release, so the exact files used are included her
 
 | File | Contents |
 |---|---|
-| `2022_construction_methods_1_loan_purposes_1_state_MD.csv` | Raw download, 2022 (148,271 rows) |
-| `2023_construction_methods_1_loan_purposes_1_state_MD.csv` | Raw download, 2023 (113,089 rows) |
-| `2024_state_MD_loan_purposes_1_construction_methods_1.csv` | Raw download, 2024 (116,150 rows) |
+| `2022_construction_methods_1_loan_purposes_1_state_MD.csv` | Raw download in zip file 'raw_hmda_files', 2022 (148,271 rows) |
+| `2023_construction_methods_1_loan_purposes_1_state_MD.csv` | Raw download in zip file 'raw_hmda_files', 2023 (113,089 rows) |
+| `2024_state_MD_loan_purposes_1_construction_methods_1.csv` | Raw download in zip file 'raw_hmda_files', 2024 (116,150 rows) |
 | `part_b_analysis.R` | The complete analysis: cleaning, descriptive analysis, models, error analysis |
 | `hmda_md_2022_2024_clean.rds` | The cleaned modelling dataset (204,736 applications, 8.72% rejected) |
 | `data_dictionary.csv` | Description of every variable in the cleaned dataset |
